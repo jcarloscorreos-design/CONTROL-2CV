@@ -1,7 +1,3 @@
-.github/workflows/build-apk.yml
-Sin el espacio inicial.
-name: Crear APK CONTROL 2CV
-
 on:
   workflow_dispatch:
   push:
